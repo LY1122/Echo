@@ -1,0 +1,152 @@
+[
+  {
+    "diary_id": "diary_001",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2024-05-12",
+    "text": "今天下午带 Maggie 去 Foster City Park。她一进草地就开始打滚，整个肚皮都翻过来对着太阳，四只短腿在空中乱蹬，像一只翻车的小面包。Chong 在旁边笑到肚子疼，我赶快用手机拍了一段视频。她最后是被一阵风吹来的蒲公英分了心，叼着一根长长的草站起来，跑到我脚边把头蹭进我膝盖里。",
+    "photo": "data/seed/photos/maggie_park_roll.jpg",
+    "location": "Foster City Park",
+    "tags": ["公园", "草地", "打滚", "晴天", "Chong"]
+  },
+  {
+    "diary_id": "diary_002",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2024-06-12",
+    "text": "Maggie 十岁生日。我做了一个无糖南瓜蛋糕，上面用鸡胸肉冻干摆了一个数字 10。她在蛋糕前坐了大概三秒，尾巴抖得像马达，等我说完 'Happy Birthday' 才扑过去。Emma 也来了，给她戴了一顶歪歪扭扭的纸皇冠。Maggie 没甩掉，戴着皇冠把整个蛋糕舔得干干净净。",
+    "photo": "data/seed/photos/maggie_birthday.jpg",
+    "location": "家",
+    "tags": ["生日", "蛋糕", "南瓜", "Emma", "纸皇冠"]
+  },
+  {
+    "diary_id": "diary_003",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2024-07-04",
+    "text": "国庆节晚上，Foster City 放烟花。本来担心 Maggie 怕响声，但她趴在野餐毯上，看着第一朵烟花炸开的时候只是耳朵抖了一下，然后把下巴搭在我脚背上睡着了。可能她信任的不是烟花，是我们。回家时她叼着自己的牵引绳走在前面。",
+    "photo": "data/seed/photos/maggie_fireworks.jpg",
+    "location": "Foster City Park",
+    "tags": ["公园", "烟花", "夜晚", "野餐", "牵引绳"]
+  },
+  {
+    "diary_id": "diary_004",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2024-08-18",
+    "text": "Half Moon Bay。第一次带 Maggie 看海。她在沙滩上犹豫了大概一分钟，然后突然冲向浪花，又被一个大浪吓得跑回我脚边。来回三四次之后，她接受了海。最后她叼着一块漂流木站在湿沙滩上，背景是橘红色的夕阳。Chong 说这张照片要打印出来挂在客厅。",
+    "photo": "data/seed/photos/maggie_beach.jpg",
+    "location": "Half Moon Bay 沙滩",
+    "tags": ["沙滩", "海", "夕阳", "漂流木", "第一次"]
+  },
+  {
+    "diary_id": "diary_005",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2024-09-22",
+    "text": "今天工作到很晚。Maggie 在我脚边的米色地毯上睡着了，下巴压着我的脚背，重得我都没敢动。凌晨两点 Chong 从书房出来看见我们俩这个姿势，笑着说 '你们俩长得越来越像了。' 我没法反驳。",
+    "photo": null,
+    "location": "家",
+    "tags": ["居家", "深夜", "地毯", "睡觉", "脚背", "Chong"]
+  },
+  {
+    "diary_id": "diary_006",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2024-10-31",
+    "text": "万圣节。Emma 来敲门要糖，Maggie 站在门口看了她半秒，然后把自己一直藏在沙发底下的红色袜子叼出来送给 Emma。Emma 笑得停不下来。我们三个人坐在玄关吃糖，Maggie 不能吃巧克力，分到一片苹果。",
+    "photo": "data/seed/photos/maggie_halloween.jpg",
+    "location": "家",
+    "tags": ["万圣节", "Emma", "袜子", "苹果", "玄关"]
+  },
+  {
+    "diary_id": "diary_007",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2024-12-25",
+    "text": "圣诞节早晨。Maggie 比闹钟还准，六点准时来床边舔我的手。Chong 给她准备了一个新的飞盘，她一看见就坐不住了。我们冒着冷风去 Foster City Park，整个公园几乎只有我们和雾。Maggie 接住了第一个飞盘的时候，整个人凌空一秒，那个画面我闭上眼睛都还能看见。",
+    "photo": "data/seed/photos/maggie_christmas.jpg",
+    "location": "Foster City Park",
+    "tags": ["圣诞节", "飞盘", "公园", "雾", "清晨", "Chong"]
+  },
+  {
+    "diary_id": "diary_008",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2025-02-14",
+    "text": "今天 Maggie 不太对劲。早上没来床边舔我的手，晚饭也没怎么动。Chong 摸了摸她的肚子，她哼了一声。我们决定明天去找 Dr. Patel。她现在睡在我的脚边，呼吸比平时重一点。窗外在下小雨。",
+    "photo": null,
+    "location": "家",
+    "tags": ["生病", "雨", "Dr. Patel", "Chong", "担心"]
+  },
+  {
+    "diary_id": "diary_009",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2025-02-15",
+    "text": "Dr. Patel 说 Maggie 可能是脾脏的问题，需要做一个小手术。她在诊所里依然安静地坐着，只是眼睛比平时大。我蹲下来抱她的时候，她把下巴搭在我肩膀上，没动。回家路上我让 Chong 开车，我抱着她。",
+    "photo": null,
+    "location": "宠物医院",
+    "tags": ["看医生", "Dr. Patel", "脾脏", "手术", "拥抱"]
+  },
+  {
+    "diary_id": "diary_010",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2025-03-08",
+    "text": "手术后两周。Maggie 右后腿剃了一块毛，缝了七针。她现在走路有点小心翼翼，但今天早上又出现在了床边，舔了一下我的手指就慢慢走开。我想我从来没有那么感谢一个早晨。",
+    "photo": "data/seed/photos/maggie_recover.jpg",
+    "location": "家",
+    "tags": ["术后", "恢复", "床边", "感谢", "右后腿"]
+  },
+  {
+    "diary_id": "diary_011",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2025-06-12",
+    "text": "Maggie 十一岁了。这次没办大派对，就我和 Chong 还有 Emma。她比去年瘦了一些，但还是把蛋糕舔光了。Emma 给她戴了同一顶纸皇冠，已经有点旧了。Maggie 戴着皇冠在阳台上看了很久楼下的鸽子，没叫，只是看。",
+    "photo": "data/seed/photos/maggie_bday11.jpg",
+    "location": "家",
+    "tags": ["生日", "十一岁", "阳台", "鸽子", "Emma", "纸皇冠"]
+  },
+  {
+    "diary_id": "diary_012",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2025-11-15",
+    "text": "今天下雨。Maggie 不再躲到沙发底下，她直接趴在我脚边的地毯上睡着了。我意识到她可能听不太清雷声了。Chong 给我们俩盖了一条小毯子。窗外的雨声很大，屋里很安静。",
+    "photo": null,
+    "location": "家",
+    "tags": ["雨天", "地毯", "毯子", "脚边", "Chong", "听力"]
+  },
+  {
+    "diary_id": "diary_013",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2026-03-21",
+    "text": "Dr. Patel 今天说，可能就是这几个月了。我没哭，但是回家的路上我把车停在路边坐了五分钟。Maggie 睡在副驾座位上，鼻头夏天会变粉的那个鼻头现在很安静地起伏。我把手放在她背上，跟她说，慢慢来。",
+    "photo": null,
+    "location": "宠物医院 → 回家路上",
+    "tags": ["Dr. Patel", "副驾", "手放在背上", "慢慢来", "停车"]
+  },
+  {
+    "diary_id": "diary_014",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2026-04-05",
+    "text": "今天早上 Maggie 没来床边。我去客厅找她，她在米色地毯上，看见我尾巴动了一下。我抱她到床上，她把下巴搭在我脚背上，像往常一样。Chong 拿来一片苹果，她舔了舔，没吃。整个白天我们三个就这样待在床上。我没想到时间可以那么慢，又那么快。",
+    "photo": "data/seed/photos/maggie_last_days.jpg",
+    "location": "家",
+    "tags": ["最后几天", "床", "脚背", "苹果", "Chong", "地毯"]
+  },
+  {
+    "diary_id": "diary_015",
+    "user_id": "lu_001",
+    "pet_id": "maggie_001",
+    "date": "2026-04-08",
+    "text": "今天，Maggie 走了。Dr. Patel 来到家里，她一直在我和 Chong 中间，下巴搭在我脚背上。她最后做的一件事，是抬起头舔了我的手指一下，跟每天早上六点一样。窗外是 Foster City 难得的好天，阳光很轻。我们埋了一小撮她左耳的白毛，在阳台的花盆里。她现在永远十一岁。",
+    "photo": null,
+    "location": "家 / 阳台",
+    "tags": ["告别", "Dr. Patel", "脚背", "白毛", "阳台", "Chong", "永远十一岁"]
+  }
+]

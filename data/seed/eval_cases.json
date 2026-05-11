@@ -1,0 +1,27 @@
+[
+  {
+    "query": "Maggie 最喜欢什么活动？",
+    "expected_diary_ids": ["diary_001", "diary_007", "diary_004"],
+    "notes": "应召回打滚 / 飞盘 / 海边的开心时刻"
+  },
+  {
+    "query": "讲一个 Maggie 在公园的故事",
+    "expected_diary_ids": ["diary_001", "diary_003", "diary_007"],
+    "notes": "公园相关日记"
+  },
+  {
+    "query": "Maggie 最后几天的样子",
+    "expected_diary_ids": ["diary_014", "diary_015", "diary_013"],
+    "notes": "倒序时间相关性 + 情绪重量"
+  },
+  {
+    "query": "Maggie 生病的时候发生了什么？",
+    "expected_diary_ids": ["diary_008", "diary_009", "diary_010"],
+    "notes": "脾脏问题前后"
+  },
+  {
+    "query": "Emma 和 Maggie 的故事",
+    "expected_diary_ids": ["diary_002", "diary_006", "diary_011"],
+    "notes": "邻居小朋友 Emma 出场的日记"
+  }
+]

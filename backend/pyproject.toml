@@ -1,0 +1,17 @@
+[project]
+name = "echo-backend"
+version = "0.1.0"
+description = "Echo / Pawever — Agentic AI Pet Memorial Companion (backend)"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]  # we wrap prompts; line length not always meaningful
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

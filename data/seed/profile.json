@@ -1,0 +1,53 @@
+{
+  "user_id": "lu_001",
+  "pet_id": "maggie_001",
+  "name": "Maggie",
+  "species": "Dog",
+  "breed": "Pembroke Welsh Corgi",
+  "birthday": "2014-06-12",
+  "passed_away": "2026-04-08",
+  "personality": [
+    "黏人",
+    "贪吃",
+    "对小孩很有耐心",
+    "怕雷声",
+    "见到草地会兴奋打滚"
+  ],
+  "habits": [
+    "每天早上六点会来床边舔主人的手",
+    "听到拆零食袋的声音会立刻冲过来",
+    "下雨天躲在沙发底下",
+    "睡觉时把下巴搭在主人脚背上",
+    "出门前会自己叼回牵引绳"
+  ],
+  "physical_marks": [
+    "左耳尖有一小撮白毛",
+    "右后腿有一道淡淡的手术疤痕",
+    "鼻头夏天会变成粉色"
+  ],
+  "favorite_places": [
+    "Foster City Park",
+    "家里阳台",
+    "Half Moon Bay 沙滩",
+    "客厅的米色地毯"
+  ],
+  "favorite_activities": [
+    "追泡泡",
+    "捡飞盘",
+    "在草地上打滚",
+    "趴在阳台上看楼下的鸽子",
+    "把袜子叼到主人面前"
+  ],
+  "favorite_foods": [
+    "南瓜泥",
+    "鸡胸肉冻干",
+    "苹果切片",
+    "无糖花生酱"
+  ],
+  "key_people": [
+    "主人 Lu",
+    "伴侣 Chong",
+    "邻居小朋友 Emma",
+    "Dr. Patel(Maggie 的兽医)"
+  ]
+}

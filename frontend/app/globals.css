@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background: #faf7f2;
+  color: #2b241d;
+}
+
+body {
+  font-feature-settings: 'palt';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* iOS-style safe area padding so the bottom nav clears the home bar */
+.safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 4.5rem);
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-sm border border-soft p-4;
+}
+
+.tag {
+  @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs bg-soft text-ink/80;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-4 py-2 text-sm font-medium transition;
+}
+.btn-primary { @apply btn bg-accent text-white hover:opacity-90 active:opacity-80; }
+.btn-ghost   { @apply btn text-ink hover:bg-soft active:bg-soft/70; }
