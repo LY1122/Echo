@@ -125,9 +125,13 @@ POISON_USER_TEMPLATE = """宠物档案 (profile)：
 候选条目：
 {candidates}
 
-请输出 JSON：
+请输出严格 JSON，结构必须是一个对象：
 {{"flags": [<index from 1>, ...], "reason": "..."}}
-（flags 为可疑条目索引列表，可为空）"""
+
+要求：
+- 如果没有任何可疑条目，输出 {{"flags": [], "reason": ""}}
+- 不要输出数组、字符串或其它非对象的内容
+- 不要在 JSON 前后加任何解释或 markdown 代码块"""
 
 
 def poison_check(

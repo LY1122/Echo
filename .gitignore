@@ -47,3 +47,4 @@ Thumbs.db
 # --- Eval / monitoring artifacts ---
 backend/echo/evals/runs/
 *.eval.json
+backend/.env.example

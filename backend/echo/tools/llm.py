@@ -11,6 +11,40 @@ from __future__ import annotations
 import base64
 import json
 import re
+
+# ---- Image format detection (used by both Anthropic + Google vision adapters) ----
+
+_IMAGE_MAGIC_BYTES: list[tuple[bytes, str]] = [
+    (b"\xff\xd8\xff", "image/jpeg"),
+    (b"\x89PNG\r\n\x1a\n", "image/png"),
+    (b"GIF87a", "image/gif"),
+    (b"GIF89a", "image/gif"),
+    (b"RIFF", "image/webp"),  # WEBP starts with RIFF then has WEBP at offset 8; good-enough
+]
+
+
+def _detect_image_media_type(raw: bytes, fallback_suffix: str = "") -> str:
+    """Detect the real image format from magic bytes.
+
+    Why: filename suffixes lie (a `.jpg` file can be a PNG after a rename).
+    Anthropic / Google vision APIs reject the call if media_type doesn't match
+    the actual bytes — leading to opaque `BadRequestError`. This makes vision
+    robust to any rename / extension drift.
+    """
+    for sig, mime in _IMAGE_MAGIC_BYTES:
+        if raw.startswith(sig):
+            return mime
+    # Fallback to suffix-based guess if magic detection failed
+    suf = fallback_suffix.lower()
+    if suf in {".jpg", ".jpeg"}:
+        return "image/jpeg"
+    if suf == ".png":
+        return "image/png"
+    if suf == ".webp":
+        return "image/webp"
+    if suf == ".gif":
+        return "image/gif"
+    return "application/octet-stream"
 from pathlib import Path
 
 from tenacity import retry, stop_after_attempt, wait_exponential
@@ -79,8 +113,9 @@ class AnthropicLLM(LLMProvider):
         path = Path(image_path)
         if not path.exists():
             raise FileNotFoundError(f"Vision input not found: {image_path}")
-        b64 = base64.standard_b64encode(path.read_bytes()).decode()
-        media_type = "image/jpeg" if path.suffix.lower() in {".jpg", ".jpeg"} else "image/png"
+        raw = path.read_bytes()
+        media_type = _detect_image_media_type(raw, fallback_suffix=path.suffix)
+        b64 = base64.standard_b64encode(raw).decode()
 
         msg = self._client.messages.create(
             model=self._model,

@@ -1,0 +1,451 @@
+[
+  {
+    "diary_id": "diary_001",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2019-11-15",
+    "text": "我们刚搬到 Vegas,屋子里还堆着没拆完的箱子。我和 Jack 一回头,看见蛋蛋满地跑——嘴上不知道什么时候套了一个塑料袋,整张小脸都罩住了。我赶紧扑过去把袋子从她头上抽下来。她甩了甩头,小短尾巴又开始疯狂摇摆,好像什么都没发生过一样。",
+    "text_en": "We had just moved to Vegas. Unpacked boxes were still piled around the room. Jack and I turned around and there she was — Maggie tearing across the floor with a plastic bag somehow over her entire face. I dove for her and yanked it off. She shook her head, started wagging that stubby tail again, and kept going like nothing had happened.",
+    "photo_path": "diary_001.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "Vegas",
+    "activities": [
+      "搬家",
+      "跑",
+      "套塑料袋",
+      "摇尾巴"
+    ],
+    "emotions": [
+      "着急",
+      "轻松"
+    ],
+    "people": [
+      "Jack",
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:16.382052"
+  },
+  {
+    "diary_id": "diary_002",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2020-02-15",
+    "text": "院子里,蛋蛋和球球凑在一起。蛋蛋的卷毛在阳光下亮亮的,卷得乱七八糟,脚趾间的毛长得像穿了拖鞋。它一边盯着球球,一边摇尾巴——那条像唐老鸭一样的短尾。",
+    "text_en": "Out in the yard, Maggie sidled up to Qiuqiu. Her curly fur was glowing in the sun, all rumpled. The fluff between her toes looked like little slippers. She kept her eyes on Qiuqiu and wagged that short Donald-Duck tail the whole time.",
+    "photo_path": "diary_002.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "院子",
+    "activities": [
+      "摇尾巴",
+      "盯着"
+    ],
+    "emotions": [],
+    "people": [],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:22.089666"
+  },
+  {
+    "diary_id": "diary_003",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2020-08-15",
+    "text": "今天又去了狗公园,它最喜欢的地方。蛋蛋一进园子小屁股就抖个不停,跑得四个小短腿都看不清。回来路上她终于安静下来,趴在车后排,像一根用完了电的小指针。",
+    "text_en": "Back to the dog park today — her favorite place in the world. The moment she crossed the gate, her little hips started shaking nonstop and her four short legs blurred. On the drive home she finally went quiet, sprawled across the back seat like a tiny clock-hand that had run out of battery.",
+    "photo_path": "diary_003.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "狗公园",
+    "activities": [
+      "去狗公园",
+      "跑"
+    ],
+    "emotions": [
+      "喜欢",
+      "安静"
+    ],
+    "people": [],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:26.435234"
+  },
+  {
+    "diary_id": "diary_004",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2020-12-23",
+    "text": "给蛋蛋穿上了圣诞老人的小衣服,准备过圣诞。它一脸'你们又在搞什么'的表情,但又乖乖地不挣扎。红色的小斗篷盖在卷卷的毛上,飞机耳一搭——像一只很认真的迷你圣诞老人。",
+    "text_en": "Dressed Maggie up in a tiny Santa outfit for Christmas. Her face was pure 'what are you two doing now' — but she sat there and let me do it. The little red cape draped over her curly fur, ears folded down — a very serious miniature Santa.",
+    "photo_path": "diary_004.jpg",
+    "extra_photos": [
+      "diary_004_b.jpg"
+    ],
+    "image_description": null,
+    "location": null,
+    "activities": [
+      "穿衣服",
+      "过圣诞"
+    ],
+    "emotions": [
+      "乖乖",
+      "不挣扎"
+    ],
+    "people": [],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:30.428072"
+  },
+  {
+    "diary_id": "diary_005",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2021-07-03",
+    "text": "我们租了一辆房车,带蛋蛋一起去 Lake Powell,帮朋友求婚。一路上蛋蛋窝在车里,湖边的风一吹,她小耳朵反复倒来倒去。湖水蓝得发亮,她第一次见这么大的水,愣愣地看了好一会儿,然后回头看我,像在确认这一切是真的。",
+    "text_en": "We rented an RV and brought Maggie along to Lake Powell to help a friend propose. She curled up in the cabin most of the way. By the lake the wind kept flipping her little ears back and forth. The water was almost too blue to be real — it was her first time seeing a body of water that big. She stared at it for a long moment, then turned back to look at me, like she needed to confirm it was real.",
+    "photo_path": "diary_005.jpg",
+    "extra_photos": [
+      "diary_005_b.jpg",
+      "diary_005_c.jpg"
+    ],
+    "image_description": null,
+    "location": "Lake Powell",
+    "activities": [
+      "租房车",
+      "求婚",
+      "看湖水"
+    ],
+    "emotions": [
+      "愣愣地看",
+      "确认"
+    ],
+    "people": [
+      "朋友",
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:35.325342"
+  },
+  {
+    "diary_id": "diary_006",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2021-11-15",
+    "text": "今天在客厅做 workout,蛋蛋就在沙发上,小脑袋枕在沙发扶手上看我跳。每做完一组她就抬眼看我一下,像一个非常专业的小教练。",
+    "text_en": "Did my workout in the living room today. Maggie watched from the couch, chin resting on the armrest. After every set she'd glance up at me — like a very professional little coach signing off on the rep.",
+    "photo_path": "diary_006.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "客厅",
+    "activities": [
+      "做workout",
+      "跳",
+      "看"
+    ],
+    "emotions": [],
+    "people": [
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:40.042561"
+  },
+  {
+    "diary_id": "diary_007",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-01-15",
+    "text": "我和 Jack 这次回康州陪爷爷奶奶过年,把蛋蛋送去了寄养中心。寄养中心在 Instagram story 里发了她的照片——蛋蛋趴在地上,飞机耳一搭,看着像在等谁回来接她。我盯着那张照片看了很久。",
+    "text_en": "Jack and I flew back to Connecticut for Lunar New Year with his grandparents, and boarded Maggie at a kennel. The kennel posted her on their Instagram story — she was lying on the floor, ears folded down, looking like she was waiting for someone to come back for her. I stared at that photo for a very long time.",
+    "photo_path": "diary_007.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "康州",
+    "activities": [
+      "过年",
+      "寄养",
+      "趴在地上"
+    ],
+    "emotions": [
+      "等待"
+    ],
+    "people": [
+      "Jack",
+      "爷爷",
+      "奶奶",
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:43.882109"
+  },
+  {
+    "diary_id": "diary_008",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-02-15",
+    "text": "我不让她自己下楼,因为腰不能受冲击。结果今天一回头,这位蛋蛋小姐已经鬼鬼祟祟下到一楼,正准备装作什么都没发生。被我一喊,飞机耳立刻贴下来,头低低的——'我错了'的样子又装得很到位。",
+    "text_en": "I don't let her go down the stairs alone — her back can't take the impact. So of course today I turn around and Miss Maggie has already snuck downstairs and is trying to play it cool. The moment I called her name, her ears went flat, her head dropped — the 'I-know-I-messed-up' pose was on point.",
+    "photo_path": "diary_008.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "楼梯",
+    "activities": [
+      "下楼",
+      "装作什么都没发生"
+    ],
+    "emotions": [
+      "鬼鬼祟祟",
+      "我错了"
+    ],
+    "people": [
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:48.502877"
+  },
+  {
+    "diary_id": "diary_009",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-03-15",
+    "text": "我们在饭桌上吃饭,一抬头——蛋蛋已经偷偷爬上了饭桌的椅子,小脑袋探在桌沿,鼻子动得飞快。看见我们看她,小尾巴还在装无辜地小幅度摇。",
+    "text_en": "Mid-dinner I look up — Maggie has somehow climbed onto a dining chair, her little head propped right at the edge of the table, nose twitching at warp speed. When she caught us staring, the tail kept up a small innocent wag, as if that would explain anything.",
+    "photo_path": "diary_009.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "饭桌",
+    "activities": [
+      "吃饭",
+      "爬上椅子",
+      "摇尾巴"
+    ],
+    "emotions": [
+      "装无辜"
+    ],
+    "people": [
+      "我们"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:52.683670"
+  },
+  {
+    "diary_id": "diary_010",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-04-10",
+    "text": "今天来了别人家的小狗串门,蛋蛋第一秒就把自己最爱的玩具叼到了嘴里。然后两只就杠上了,一只叼一头,谁也不松口,在地毯上转圈圈,转了很久。",
+    "text_en": "A friend's dog came over for a play date. The first thing Maggie did was grab her favorite toy in her mouth. Then the two of them locked in — one end each, neither willing to let go, spinning in slow circles on the rug for what felt like ages.",
+    "photo_path": "diary_010.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "地毯上",
+    "activities": [
+      "串门",
+      "叼玩具",
+      "转圈圈"
+    ],
+    "emotions": [
+      "争抢",
+      "不松口"
+    ],
+    "people": [],
+    "tags": [],
+    "created_at": "2026-05-11T20:29:56.820099"
+  },
+  {
+    "diary_id": "diary_011",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-04-15",
+    "text": "Jack 开车送我去机场,蛋蛋和球球都在车上。我在车下道别,蛋蛋忽然意识到我要走——一下从副驾窜到右后门,身上的牵引绳还紧紧勒在脖子上。它从车窗里盯着我,小短腿用力往上撑,我隔着玻璃没敢回头看第二眼。",
+    "text_en": "Jack drove me to the airport. Maggie and Qiuqiu were both in the car. I stepped out to say goodbye, and Maggie suddenly realized I was leaving — she launched from the front passenger seat to the right rear door in one motion, her leash still taut around her neck. She stared at me through the window, her short legs pushing up hard. I couldn't bring myself to look back a second time.",
+    "photo_path": "diary_011.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "机场",
+    "activities": [
+      "开车",
+      "送别",
+      "道别",
+      "窜",
+      "盯着",
+      "撑"
+    ],
+    "emotions": [
+      "意识到",
+      "不舍"
+    ],
+    "people": [
+      "Jack",
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:30:01.437466"
+  },
+  {
+    "diary_id": "diary_012",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-04-25",
+    "text": "回北京被隔离的第几天,和 Jack 视频。Jack 把手机镜头对准蛋蛋。屏幕里的蛋蛋歪着头,飞机耳一前一后,小鼻子凑到镜头跟前嗅了一下——她大概在想,妈妈怎么变成了一块亮亮的小玻璃。",
+    "text_en": "Day-something of quarantine after flying back to Beijing. I FaceTimed Jack. He turned the camera to Maggie. On the screen she tilted her head, one ear forward, one back, then pushed her tiny nose right up to the lens and sniffed it. She must have been wondering how mom turned into a small piece of glowing glass.",
+    "photo_path": "diary_012.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "北京",
+    "activities": [
+      "隔离",
+      "视频",
+      "歪头",
+      "嗅"
+    ],
+    "emotions": [],
+    "people": [
+      "Jack",
+      "妈妈"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:30:06.271450"
+  },
+  {
+    "diary_id": "diary_013",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-05-20",
+    "text": "今天是球球的生日。我把生日帽戴在蛋蛋头上(球球嫌弃,戴不住)。蛋蛋顶着尖尖的生日帽,坐得端端正正,脸上写着'我承受了不属于我的责任'。",
+    "text_en": "Today was Qiuqiu's birthday. I put the birthday hat on Maggie (Qiuqiu shook his off in disgust). She sat there perfectly upright with a pointy hat on her head, face clearly saying: 'I am bearing a responsibility that is not mine.'",
+    "photo_path": "diary_013.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": null,
+    "activities": [
+      "生日",
+      "戴生日帽"
+    ],
+    "emotions": [
+      "嫌弃",
+      "承受责任"
+    ],
+    "people": [
+      "我",
+      "球球"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:30:10.585461"
+  },
+  {
+    "diary_id": "diary_014",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-10-15",
+    "text": "今天给蛋蛋戴了一个假发——长长的金色头发盖在她原本卷卷的小毛上,显得脸忽然变小了一圈。她仰着头看我,像一个非常困惑的小老太太,然后试图甩头把假发甩下来。",
+    "text_en": "Put a wig on Maggie today — long golden hair draped over her own curly fur, and suddenly her face looked one size smaller. She looked up at me like a very confused little old lady, then tried to fling the wig off with one head shake.",
+    "photo_path": "diary_014.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": null,
+    "activities": [
+      "戴假发",
+      "仰头看",
+      "甩头"
+    ],
+    "emotions": [
+      "困惑"
+    ],
+    "people": [
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:30:14.391023"
+  },
+  {
+    "diary_id": "diary_015",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2022-11-17",
+    "text": "蛋蛋 5 岁生日!我和 Jack 准备了一堆礼物堆在地毯上,让她坐在中间合照。她坐得很端正——但小鼻子一直忍不住往那个装零食的袋子方向探。整张照片里,她的眼睛只看着那个袋子。",
+    "text_en": "Maggie's 5th birthday! Jack and I piled a small mountain of gifts on the rug and sat her in the middle for the photo. She held her pose — but her little nose kept drifting toward the bag of treats off to the side. In every shot, her eyes were locked on that one bag.",
+    "photo_path": "diary_015.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "地毯上",
+    "activities": [
+      "生日",
+      "合照",
+      "坐"
+    ],
+    "emotions": [
+      "忍不住"
+    ],
+    "people": [
+      "Jack"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T20:30:18.352702"
+  },
+  {
+    "diary_id": "diary_016",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2023-01-15",
+    "text": "蛋蛋睡得四仰八叉,肚皮朝上,四个小短腿翘在空中,中间那个旋朝着天花板。她睡得那么放心,完全没有要做小狗的自觉。",
+    "text_en": "Maggie was sleeping completely splayed out — belly up, all four short legs in the air, the swirl on her stomach pointing straight at the ceiling. She was sleeping so unguardedly, with absolutely zero awareness of needing to behave like a dog.",
+    "photo_path": "diary_016.jpg",
+    "extra_photos": [],
+    "image_description": null,
+    "location": "天花板",
+    "activities": [
+      "睡觉"
+    ],
+    "emotions": [
+      "放心"
+    ],
+    "people": [],
+    "tags": [],
+    "created_at": "2026-05-11T20:30:23.890052"
+  },
+  {
+    "diary_id": "diary_017",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2020-04-15",
+    "text": "今天给蛋蛋准备了一小份特别的下午茶。她坐得端端正正,小鼻子已经动了三下。我刚把小盘子放下,她就一口叼走了。",
+    "text_en": "Made Maggie a little afternoon snack today. She sat bolt upright; her tiny nose twitched three times in a row. The instant I set the plate down, she snagged the whole thing in one bite.",
+    "photo_path": "diary_017.jpg",
+    "extra_photos": [],
+    "image_description": "[图片描述] 场景: 客厅地毯上的互动时刻；宠物动作: 坐在地毯上抬头专注地看着主人手中的草莓；可见物品: 草莓, 沙发, 咖啡桌, 书架, 表情符号抱枕, 地毯；情绪: 好奇；时段: day",
+    "location": null,
+    "activities": [
+      "准备下午茶",
+      "坐着",
+      "叼走"
+    ],
+    "emotions": [],
+    "people": [
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T21:48:59.548399"
+  },
+  {
+    "diary_id": "diary_018",
+    "user_id": "rio_001",
+    "pet_id": "doudou_001",
+    "date": "2020-07-20",
+    "text": "夏天的下午,我切了一片放在她的小碗里。蛋蛋探头闻了一下,然后整张脸埋了进去,吃完之后下巴上还粘着一颗小小的黑色籽。",
+    "text_en": "Summer afternoon. I sliced a piece and dropped it in her bowl. Maggie leaned in for a sniff, then plunged her whole face into it. When she came up for air, a tiny black seed was stuck to her chin.",
+    "photo_path": "diary_018.jpg",
+    "extra_photos": [],
+    "image_description": "[图片描述] 场景: 室内地毯上两只柯基看着西瓜；宠物动作: 两只柯基坐在地毯上抬头看着主人手中的西瓜；可见物品: 西瓜, 地毯, 蜜蜂玩具服装, 足球玩具, 项圈；情绪: 好奇；时段: unclear",
+    "location": null,
+    "activities": [
+      "切",
+      "闻",
+      "吃"
+    ],
+    "emotions": [],
+    "people": [
+      "我"
+    ],
+    "tags": [],
+    "created_at": "2026-05-11T21:49:08.747856"
+  }
+]

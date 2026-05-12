@@ -1,53 +1,174 @@
 {
-  "user_id": "lu_001",
-  "pet_id": "maggie_001",
-  "name": "Maggie",
+  "user_id": "rio_001",
+  "pet_id": "doudou_001",
+  "name": "蛋蛋",
+  "name_en": "Maggie",
+  "nickname": "毛蛋",
   "species": "Dog",
-  "breed": "Pembroke Welsh Corgi",
-  "birthday": "2014-06-12",
-  "passed_away": "2026-04-08",
+  "breed": "Pembroke Welsh Corgi (短毛柯基)",
+  "breed_en": "Pembroke Welsh Corgi",
+  "birthday": "2017-11-17",
+  "passed_away": "2026-03-31",
+  "profile_photo": "doudou_profile.jpg",
+  "hero_photo": "doudou_hero.jpg",
   "personality": [
+    "黏人,会撒娇",
+    "听到拆零食袋秒到现场",
+    "看见人会疯狂摇尾巴,然后低着头飞机耳凑上来等摸摸",
+    "讨厌被碰后腿,害怕剪指甲,有点讨厌刷牙",
+    "聪明,愿意听指令,'好 girl'她全听得懂",
+    "对小动物温柔到犯傻 (曾经把仓鼠含在嘴里湿漉漉的)"
+  ],
+  "personality_en": [
+    "Clingy, a little bit of a show-off when she wants love",
+    "Materializes the instant a snack bag is opened",
+    "Sees a person → tail goes wild, head bows, ears go airplane mode, comes in for the pet",
+    "Hates having her back legs touched; afraid of nail trims; not a fan of toothbrush",
+    "Smart and willing to listen — she understands 'good girl' perfectly",
+    "Absurdly gentle with smaller animals (once carried our hamster in her mouth, dripping wet)"
+  ],
+  "personality_tags": [
     "黏人",
+    "撒娇精",
     "贪吃",
-    "对小孩很有耐心",
-    "怕雷声",
-    "见到草地会兴奋打滚"
+    "飞机耳",
+    "怕剪指甲",
+    "摇尾巴狂魔",
+    "好 girl",
+    "温柔"
+  ],
+  "personality_tags_en": [
+    "Clingy",
+    "Cuddly",
+    "Snack radar",
+    "Airplane ears",
+    "Hates nail trims",
+    "Tail wagger",
+    "Good girl",
+    "Gentle soul"
   ],
   "habits": [
-    "每天早上六点会来床边舔主人的手",
-    "听到拆零食袋的声音会立刻冲过来",
-    "下雨天躲在沙发底下",
-    "睡觉时把下巴搭在主人脚背上",
-    "出门前会自己叼回牵引绳"
+    "喜欢被抓胸口",
+    "喜欢听别人对她说'冠军冠军冠军'",
+    "喜欢自己铺床单,然后钻进床单里玩躲猫猫",
+    "喜欢在被子里翻找玩具",
+    "见到家人离开会冲向门口的座位想跟出去"
+  ],
+  "habits_en": [
+    "Loves chest scratches",
+    "Loves being told 'champion, champion, champion'",
+    "Likes to fluff a bedsheet and burrow under it to play hide-and-seek",
+    "Roots around under the comforter to find a toy",
+    "When she sees family leaving, she rushes to the seat closest to the door"
   ],
   "physical_marks": [
-    "左耳尖有一小撮白毛",
-    "右后腿有一道淡淡的手术疤痕",
-    "鼻头夏天会变成粉色"
+    "左前爪从右数第 1 和第 3 个指甲是黑色的",
+    "脸中间从眼睛到鼻子之间有一段若隐若现的白线",
+    "肚子正中央有一个旋",
+    "右后腰区域曾经长过一颗皮脂腺瘤",
+    "毛是卷卷的,脚趾间的毛长长的",
+    "尾巴像唐老鸭的短尾,看见人疯狂摇摆",
+    "胡须大多是黑色,左前几根是白胡须"
+  ],
+  "physical_marks_en": [
+    "Left front paw: the 1st and 3rd nails (counting from the right) are black",
+    "A faint white line down the center of her face, between her eyes and nose",
+    "A swirl exactly in the middle of her belly",
+    "Once had a small sebaceous cyst on her right lower back",
+    "Curly fur, with longer tufts between her toes",
+    "A stubby tail like Donald Duck's — wags like crazy when she sees a person",
+    "Mostly black whiskers, with a few white ones on the left front"
   ],
   "favorite_places": [
-    "Foster City Park",
-    "家里阳台",
-    "Half Moon Bay 沙滩",
-    "客厅的米色地毯"
+    "狗公园",
+    "床上(她自己铺好床单的那种)",
+    "被窝里"
+  ],
+  "favorite_places_en": [
+    "The dog park",
+    "The bed (the kind where she's smoothed the sheet herself)",
+    "Under the covers"
   ],
   "favorite_activities": [
-    "追泡泡",
-    "捡飞盘",
-    "在草地上打滚",
-    "趴在阳台上看楼下的鸽子",
-    "把袜子叼到主人面前"
+    "去狗公园跑跑",
+    "钻床单玩躲猫猫",
+    "在被子里翻玩具",
+    "看妈妈健身,自己窝沙发上等"
+  ],
+  "favorite_activities_en": [
+    "Running at the dog park",
+    "Burrowing under a bedsheet for hide-and-seek",
+    "Digging out a toy from under the comforter",
+    "Watching mom work out from her couch spot"
   ],
   "favorite_foods": [
-    "南瓜泥",
-    "鸡胸肉冻干",
-    "苹果切片",
-    "无糖花生酱"
+    "肉",
+    "草莓",
+    "西瓜",
+    "苹果",
+    "胡萝卜"
+  ],
+  "favorite_foods_en": [
+    "Meat",
+    "Strawberries",
+    "Watermelon",
+    "Apples",
+    "Carrots"
   ],
   "key_people": [
-    "主人 Lu",
-    "伴侣 Chong",
-    "邻居小朋友 Emma",
-    "Dr. Patel(Maggie 的兽医)"
+    "妈妈 Rio",
+    "爸爸 Jack",
+    "球球(家里另一只狗狗)",
+    "小仓鼠(家里另一只小动物,蛋蛋温柔得不行)"
+  ],
+  "key_people_en": [
+    "Mom Rio",
+    "Dad Jack",
+    "Qiuqiu (our other dog)",
+    "Our hamster (Maggie was unreasonably gentle with him)"
+  ],
+  "skills": [
+    "kisskiss",
+    "握手",
+    "坐下",
+    "躺下 / down",
+    "听指令制止家里其他宠物的行为(俗称'打 XX')",
+    "听得懂 'good girl'",
+    "配合扎针针(医院常用流程)"
+  ],
+  "skills_en": [
+    "kisskiss (on cue)",
+    "Shake",
+    "Sit",
+    "Lie down / down",
+    "On command, will go stop another pet's behavior (we call it 'hit so-and-so')",
+    "Understands 'good girl'",
+    "Stays calm and cooperative for injections at the vet"
+  ],
+  "understood_words": [
+    "好吃的 / 肉肉 / 莓莓 / 西瓜瓜 / 果果 / 萝卜卜",
+    "出去玩 / 下楼",
+    "上厕所 / peepee / 拉臭 / poopoo",
+    "妈妈拿",
+    "打球球 / 打 XX (家里另一只宠物的名字)"
+  ],
+  "understood_words_en": [
+    "yummy / meat-meat / berry-berry / 'melon-melon / fruit-fruit / carrot-carrot",
+    "go out / go downstairs",
+    "go potty / peepee / poopoo",
+    "'mom is bringing it'",
+    "'go get Qiuqiu' (or any other pet's name)"
+  ],
+  "medical_history": [
+    "很小就被诊断出 IVDD(椎间盘疾病)",
+    "运动过量就会腿瘺,需要严格管理",
+    "2024 年 11 月瘫痪,背部做了脊柱内固定手术(打了钢筋)",
+    "2026 年 3 月 31 日离开"
+  ],
+  "medical_history_en": [
+    "Diagnosed with IVDD (intervertebral disc disease) very young",
+    "Any over-exertion and she'd start limping — needed strict activity management",
+    "Paralyzed in November 2024; underwent spinal fixation surgery (steel rods placed in her back)",
+    "Left us on March 31, 2026"
   ]
 }

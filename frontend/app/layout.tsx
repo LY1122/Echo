@@ -1,10 +1,12 @@
 import './globals.css';
 import type { Metadata, Viewport } from 'next';
 import BottomNav from '@/components/BottomNav';
+import AppHeader from '@/components/AppHeader';
+import { LocaleProvider } from '@/lib/i18n';
 
 export const metadata: Metadata = {
-  title: 'Echo · Pawever',
-  description: '一个温柔的 agentic AI 宠物记忆陪伴助手',
+  title: 'Echo · Pet Memorial Companion',
+  description: 'A gentle agentic AI pet memorial companion.',
 };
 
 export const viewport: Viewport = {
@@ -16,10 +18,15 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh">
+    <html lang="en" suppressHydrationWarning>
       <body>
-        <main className="max-w-md mx-auto min-h-screen safe-bottom px-4 pt-6">{children}</main>
-        <BottomNav />
+        <LocaleProvider>
+          <main className="max-w-md mx-auto min-h-screen safe-bottom px-4">
+            <AppHeader />
+            <div className="pt-2 pb-4">{children}</div>
+          </main>
+          <BottomNav />
+        </LocaleProvider>
       </body>
     </html>
   );

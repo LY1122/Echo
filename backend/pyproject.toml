@@ -1,7 +1,7 @@
 [project]
 name = "echo-backend"
 version = "0.1.0"
-description = "Echo / Pawever — Agentic AI Pet Memorial Companion (backend)"
+description = "Echo — Agentic AI Pet Memorial Companion (backend)"
 requires-python = ">=3.11"
 
 [tool.ruff]

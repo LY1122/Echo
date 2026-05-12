@@ -3,9 +3,12 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { api, type PetProfile } from '@/lib/api';
-import { Heart, BookHeart, MessageCircle, Sun, Sparkles } from 'lucide-react';
+import { useT, localizedName, pickList, pickStr } from '@/lib/i18n';
+import { daysSince, photoUrl } from '@/lib/format';
+import { BookHeart, MessageCircle, Sun, Sparkles, Users } from 'lucide-react';
 
 export default function HomePage() {
+  const { t, locale } = useT();
   const [profile, setProfile] = useState<PetProfile | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -15,65 +18,149 @@ export default function HomePage() {
       .catch((e) => setError(String(e)));
   }, []);
 
+  const displayName = profile ? localizedName(profile, locale) : '';
+  const dsl = daysSince(profile?.passed_away);
+  const hero = photoUrl(profile?.hero_photo);
+  const avatar = photoUrl(profile?.profile_photo);
+
   return (
-    <div className="space-y-6">
-      <header className="space-y-1">
-        <p className="text-xs uppercase tracking-widest text-muted">Echo · 回响</p>
-        <h1 className="font-serif text-3xl">{profile ? `你好，${profile.name} 的家人` : '欢迎回来'}</h1>
-        <p className="text-sm text-muted">把记忆悄悄留下来，在合适的时候归还给你。</p>
+    <div className="space-y-5">
+      {/* ---- Hero ---- */}
+      <header className="relative overflow-hidden rounded-3xl border border-soft shadow-sm">
+        {hero && (
+          <div
+            className="absolute inset-0 bg-cover bg-center opacity-70"
+            style={{ backgroundImage: `url(${hero})` }}
+            aria-hidden
+          />
+        )}
+        <div className="absolute inset-0 bg-gradient-to-b from-white/40 via-white/55 to-white/85" aria-hidden />
+        <div className="relative px-5 py-6 space-y-2">
+          <p className="text-[10px] uppercase tracking-[0.25em] text-muted">
+            {t('brand.echo')} · {t('brand.echo_subtitle')}
+          </p>
+          <h1 className="font-serif text-3xl text-ink/90 leading-snug">
+            {profile
+              ? t('home.greeting_family', { name: displayName })
+              : t('home.greeting_fallback')}
+          </h1>
+          <p className="text-sm text-ink/70 max-w-xs">{t('brand.tagline')}</p>
+          {dsl !== null && (
+            <p className="pt-2 text-xs text-accent/90 font-medium">
+              {t('home.days_since', { name: displayName, n: dsl })}
+            </p>
+          )}
+        </div>
       </header>
 
+      {/* ---- Error ---- */}
       {error && (
         <div className="card text-sm text-red-700 bg-red-50 border-red-100">
-          后端连接失败：{error}
-          <p className="mt-2 text-muted">请先启动后端 (uvicorn) 并跑 bootstrap_seed 脚本。</p>
+          <p className="font-medium">{t('home.error_backend')}</p>
+          <p className="mt-1 text-xs text-red-700/80">{t('home.error_backend_hint')}</p>
+          <p className="mt-2 text-[10px] font-mono break-all opacity-70">{error}</p>
         </div>
       )}
 
-      {profile && (
-        <section className="card space-y-3">
-          <div className="flex items-center justify-between">
-            <h2 className="font-serif text-xl">{profile.name}</h2>
-            <span className="text-xs text-muted">{profile.breed}</span>
-          </div>
-          <div className="text-sm text-ink/80 space-y-1">
-            <p><span className="text-muted">性格 · </span>{profile.personality.join(' / ')}</p>
-            <p><span className="text-muted">爱去 · </span>{profile.favorite_places.join('、')}</p>
-            <p><span className="text-muted">爱做 · </span>{profile.favorite_activities.join('、')}</p>
-          </div>
-          <div className="flex flex-wrap gap-1.5 pt-1">
-            {profile.physical_marks.slice(0, 3).map((m) => (
-              <span key={m} className="tag">{m}</span>
-            ))}
-          </div>
-        </section>
-      )}
+      {/* ---- Profile card ---- */}
+      {profile && (() => {
+        const activities = pickList(profile.favorite_activities, profile.favorite_activities_en, locale);
+        const foods = pickList(profile.favorite_foods, profile.favorite_foods_en, locale);
+        const tags = pickList(profile.personality_tags, profile.personality_tags_en, locale);
+        const breed = pickStr(profile.breed, profile.breed_en, locale);
+        // separators: zh uses 、; en uses ,
+        const listSep = locale === 'zh' ? '、' : ', ';
+        return (
+          <section className="card space-y-3">
+            <div className="flex items-center gap-3">
+              {avatar && (
+                <img
+                  src={avatar}
+                  alt={displayName}
+                  className="w-14 h-14 rounded-full object-cover ring-2 ring-soft"
+                />
+              )}
+              <div className="flex-1 min-w-0">
+                <h2 className="font-serif text-xl leading-tight">
+                  {displayName}
+                  {profile.nickname && locale === 'zh' && (
+                    <span className="ml-2 text-sm text-muted">({profile.nickname})</span>
+                  )}
+                </h2>
+                <p className="text-xs text-muted truncate">
+                  {breed || t('home.profile_card_breed_unknown')}
+                </p>
+              </div>
+            </div>
 
+            <div className="text-sm text-ink/80 space-y-1.5">
+              {activities.length > 0 && (
+                <p>
+                  <span className="text-muted">{t('home.profile_loved_activities')} · </span>
+                  {activities.slice(0, 3).join(listSep)}
+                </p>
+              )}
+              {foods.length > 0 && (
+                <p>
+                  <span className="text-muted">{t('home.profile_loved_foods')} · </span>
+                  {foods.slice(0, 5).join(listSep)}
+                </p>
+              )}
+            </div>
+
+            {tags.length > 0 && (
+              <div className="pt-1 space-y-1.5">
+                <p className="text-xs text-muted">{t('home.profile_personality')}</p>
+                <div className="flex flex-wrap gap-1.5">
+                  {tags.map((tg) => (
+                    <span key={tg} className="tag">{tg}</span>
+                  ))}
+                </div>
+              </div>
+            )}
+          </section>
+        );
+      })()}
+
+      {/* ---- Quick actions ---- */}
       <section className="grid grid-cols-2 gap-3">
         <Link href="/today" className="card flex flex-col gap-2 hover:shadow-md transition">
           <Sun size={22} className="text-accent" />
-          <p className="font-medium">今天的回忆</p>
-          <p className="text-xs text-muted">让 Echo 找一个属于今天的瞬间</p>
+          <p className="font-medium">{t('home.todays_memory')}</p>
+          <p className="text-xs text-muted">{t('home.todays_memory_sub')}</p>
         </Link>
         <Link href="/diary" className="card flex flex-col gap-2 hover:shadow-md transition">
           <BookHeart size={22} className="text-accent" />
-          <p className="font-medium">写一条日记</p>
-          <p className="text-xs text-muted">文字 + 照片，会被慢慢记住</p>
+          <p className="font-medium">{t('home.write_diary')}</p>
+          <p className="text-xs text-muted">{t('home.write_diary_sub')}</p>
         </Link>
         <Link href="/ask" className="card flex flex-col gap-2 hover:shadow-md transition">
           <MessageCircle size={22} className="text-accent" />
-          <p className="font-medium">问一个问题</p>
-          <p className="text-xs text-muted">"她最喜欢什么？"</p>
+          <p className="font-medium">{t('home.ask_anything')}</p>
+          <p className="text-xs text-muted">{t('home.ask_anything_sub')}</p>
         </Link>
-        <Link href="/diary" className="card flex flex-col gap-2 hover:shadow-md transition">
-          <Heart size={22} className="text-accent" />
-          <p className="font-medium">所有记忆</p>
-          <p className="text-xs text-muted">浏览已经留下的日记</p>
+        <Link href="/companion" className="card flex flex-col gap-2 hover:shadow-md transition">
+          <Sparkles size={22} className="text-accent" />
+          <p className="font-medium">{t('nav.companion')}</p>
+          <p className="text-xs text-muted">{t('companion.subtitle')}</p>
         </Link>
       </section>
 
-      <p className="text-center text-xs text-muted pt-4 flex items-center justify-center gap-1">
-        <Sparkles size={12} /> Powered by multi-agent + LangGraph
+      <Link
+        href="/community"
+        className="block card hover:shadow-md transition"
+      >
+        <div className="flex items-center gap-3">
+          <Users size={22} className="text-accent" />
+          <div className="flex-1">
+            <p className="font-medium">{t('nav.community')}</p>
+            <p className="text-xs text-muted">{t('community.subtitle')}</p>
+          </div>
+        </div>
+      </Link>
+
+      <p className="text-center text-[11px] text-muted pt-2 pb-2 flex items-center justify-center gap-1">
+        <Sparkles size={11} /> {t('home.powered_by')}
       </p>
     </div>
   );

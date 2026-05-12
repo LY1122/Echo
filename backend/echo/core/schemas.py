@@ -27,19 +27,59 @@ class TenantContext(BaseModel):
 class PetProfile(BaseModel):
     user_id: str
     pet_id: str
-    name: str
+
+    # ---- Names ----
+    name: str  # primary display name (e.g. "蛋蛋")
+    name_en: str | None = None  # English / Latin name (e.g. "Maggie")
+    nickname: str | None = None  # any other affectionate name (e.g. "毛蛋")
+
+    # ---- Identity ----
     species: str
     breed: str | None = None
+    breed_en: str | None = None
     birthday: str | None = None
     passed_away: str | None = None
 
+    # ---- Visual asset paths (relative to PROJECT_ROOT/data/seed/photos) ----
+    profile_photo: str | None = None  # 1:1 portrait, used in cards & nav
+    hero_photo: str | None = None     # wider, softened for Home backdrop
+
+    # ---- Traits (primary = source language; *_en = optional English mirror) ----
     personality: list[str] = Field(default_factory=list)
+    personality_en: list[str] = Field(default_factory=list)
+    # Short single-word/phrase tags for chip rendering (kept separate from the
+    # longer descriptive sentences in `personality`). Display only.
+    personality_tags: list[str] = Field(default_factory=list)
+    personality_tags_en: list[str] = Field(default_factory=list)
     habits: list[str] = Field(default_factory=list)
+    habits_en: list[str] = Field(default_factory=list)
     physical_marks: list[str] = Field(default_factory=list)
+    physical_marks_en: list[str] = Field(default_factory=list)
     favorite_places: list[str] = Field(default_factory=list)
+    favorite_places_en: list[str] = Field(default_factory=list)
     favorite_activities: list[str] = Field(default_factory=list)
+    favorite_activities_en: list[str] = Field(default_factory=list)
     favorite_foods: list[str] = Field(default_factory=list)
+    favorite_foods_en: list[str] = Field(default_factory=list)
     key_people: list[str] = Field(default_factory=list)
+    key_people_en: list[str] = Field(default_factory=list)
+
+    # ---- Optional richer fields (added for pets with distinctive history) ----
+    skills: list[str] = Field(
+        default_factory=list,
+        description="Commands / tricks the pet learned (e.g. 'kisskiss', 'shake')",
+    )
+    skills_en: list[str] = Field(default_factory=list)
+    understood_words: list[str] = Field(
+        default_factory=list,
+        description="Words the pet recognized (e.g. food names, place names)",
+    )
+    understood_words_en: list[str] = Field(default_factory=list)
+    medical_history: list[str] = Field(
+        default_factory=list,
+        description="Significant medical conditions or surgeries",
+    )
+    medical_history_en: list[str] = Field(default_factory=list)
 
 
 # ---------- Episodic memory (a diary entry) ----------
@@ -54,7 +94,16 @@ class DiaryEntry(BaseModel):
     pet_id: str
     date: str  # ISO yyyy-mm-dd
     text: str
-    photo_path: str | None = None
+    text_en: str | None = Field(
+        default=None,
+        description="Optional English translation of `text`. Used only for UI display; "
+                    "RAG embeddings are computed from `text` (primary source).",
+    )
+    photo_path: str | None = None  # primary photo (used for vision describe)
+    extra_photos: list[str] = Field(
+        default_factory=list,
+        description="Additional photos for the same diary; rendered as a small grid in UI.",
+    )
 
     # auto-extracted at ingest time
     image_description: str | None = None

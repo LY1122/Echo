@@ -14,7 +14,7 @@
 1. Open `http://localhost:3000` on a phone-sized viewport.
 2. Read the profile card: name / personality / favorite places / marks.
 3. Voice-over:
-   > "This is Pawever — a memorial companion for grieving pet owners. The home
+   > "This is Echo — a memorial companion for grieving pet owners. The home
    > screen shows everything Echo currently knows about Maggie. The architecture
    > behind this is a 5-agent system orchestrated by LangGraph."
 

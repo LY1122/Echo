@@ -8,17 +8,37 @@ export type PetProfile = {
   user_id: string;
   pet_id: string;
   name: string;
+  name_en?: string | null;
+  nickname?: string | null;
   species: string;
   breed?: string;
+  breed_en?: string | null;
   birthday?: string;
   passed_away?: string;
+  profile_photo?: string | null;
+  hero_photo?: string | null;
   personality: string[];
+  personality_en?: string[];
+  personality_tags?: string[];
+  personality_tags_en?: string[];
   habits: string[];
+  habits_en?: string[];
   physical_marks: string[];
+  physical_marks_en?: string[];
   favorite_places: string[];
+  favorite_places_en?: string[];
   favorite_activities: string[];
+  favorite_activities_en?: string[];
   favorite_foods: string[];
+  favorite_foods_en?: string[];
   key_people: string[];
+  key_people_en?: string[];
+  skills?: string[];
+  skills_en?: string[];
+  understood_words?: string[];
+  understood_words_en?: string[];
+  medical_history?: string[];
+  medical_history_en?: string[];
 };
 
 export type DiaryEntry = {
@@ -27,7 +47,9 @@ export type DiaryEntry = {
   pet_id: string;
   date: string;
   text: string;
+  text_en?: string | null;
   photo_path?: string | null;
+  extra_photos?: string[];
   image_description?: string | null;
   location?: string | null;
   activities: string[];

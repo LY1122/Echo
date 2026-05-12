@@ -1,9 +1,9 @@
-# Echo · Pawever
+# Echo
 
 > An agentic AI pet memorial companion.
 > Stanford BUS-157 Capstone — Level 1 architecture + Level 2 MVP.
 
-Pawever (codename **Echo**) helps a grieving pet owner *capture*, *organize*,
+**Echo** helps a grieving pet owner *capture*, *organize*,
 and *return* memories of a beloved pet. The owner writes diary entries with
 optional photos; Echo ingests, indexes, and grounds them in a per-tenant
 Context Graph; then proactively returns memories at meaningful moments
@@ -86,7 +86,7 @@ python -m echo.evals.grounding_eval
 ## Folder layout
 
 ```
-Pawever/
+Echo/
 ├── backend/
 │   ├── echo/
 │   │   ├── core/           # Schemas + interfaces (no infra deps)

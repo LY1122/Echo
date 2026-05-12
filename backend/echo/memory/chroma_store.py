@@ -95,6 +95,10 @@ class ChromaVectorStore(VectorStore):
         metas = metas_raw[0] if metas_raw else []
         dists = dists_raw[0] if dists_raw else []
         for i, doc, meta, dist in zip(ids, docs, metas, dists, strict=False):
+            # Chroma can return None metadata when a record was upserted with
+            # `metadatas=None`; treat it as an empty dict so downstream code
+            # doesn't choke.
+            meta = meta or {}
             # cosine distance → similarity 1 - d (Chroma uses L2 by default; we'll
             # treat as a generic descending-relevance score = -distance)
             out.append(

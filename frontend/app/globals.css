@@ -34,3 +34,15 @@ body {
 }
 .btn-primary { @apply btn bg-accent text-white hover:opacity-90 active:opacity-80; }
 .btn-ghost   { @apply btn text-ink hover:bg-soft active:bg-soft/70; }
+
+/* ---- Companion: floating heart animation ---- */
+@keyframes heart-float {
+  0%   { transform: translateY(0)      scale(0.9) rotate(-6deg); opacity: 0; }
+  10%  { opacity: 1; }
+  60%  { transform: translateY(-180px) scale(1.2) rotate(6deg);  opacity: 0.95; }
+  100% { transform: translateY(-280px) scale(0.6) rotate(-2deg); opacity: 0; }
+}
+.animate-heart-float {
+  animation: heart-float 1.6s ease-out forwards;
+  will-change: transform, opacity;
+}

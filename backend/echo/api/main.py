@@ -9,7 +9,7 @@ from fastapi.responses import HTMLResponse
 
 from ..config import settings
 from ..core import setup_logging
-from .routes import diary, graph_routes, health, memories, profile, query
+from .routes import diary, graph_routes, health, memories, photos, profile, query
 
 
 @asynccontextmanager
@@ -19,7 +19,7 @@ async def _lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="Echo / Pawever API",
+    title="Echo API",
     version="0.1.0",
     description="Agentic AI pet memorial companion",
     lifespan=_lifespan,
@@ -40,8 +40,9 @@ app.include_router(diary.router)
 app.include_router(query.router)
 app.include_router(memories.router)
 app.include_router(graph_routes.router)
+app.include_router(photos.router)
 
 
 @app.get("/", response_class=HTMLResponse, include_in_schema=False)
 def root() -> str:
-    return "<h1>Echo / Pawever API</h1><p>See <a href='/docs'>/docs</a>.</p>"
+    return "<h1>Echo API</h1><p>See <a href='/docs'>/docs</a>.</p>"
